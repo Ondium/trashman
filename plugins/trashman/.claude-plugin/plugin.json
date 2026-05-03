@@ -1,0 +1,5 @@
+{
+  "name": "trashman",
+  "description": "Vault hygiene scanner with lifecycle tracking and value-drift detection",
+  "version": "0.1.0"
+}

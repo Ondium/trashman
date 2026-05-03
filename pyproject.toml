@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "trashman"
+version = "0.1.0"
+description = "Vault hygiene scanner with lifecycle tracking and value-drift detection"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{name = "Michael G. Banchick"}]
+keywords = ["vault", "hygiene", "obsidian", "lifecycle", "cleanup", "claude-code"]
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+trash = ["send2trash>=1.8"]
+dev = ["pytest>=7", "pytest-cov"]
+
+[project.scripts]
+trashman = "trashman_lib.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Ondium/trashman"
+Repository = "https://github.com/Ondium/trashman"
+Issues = "https://github.com/Ondium/trashman/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["plugins/trashman/scripts/trashman_lib"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

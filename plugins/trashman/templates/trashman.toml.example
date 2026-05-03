@@ -1,0 +1,20 @@
+# trashman config — drop into vault root
+scope = ["./"]
+authoritative_files = []
+ignore = []
+
+[thresholds]
+stale_yellow_days = 14
+stale_red_days = 30
+bloat_yellow_lines = 500
+bloat_red_lines = 1000
+max_findings_shown = 30
+
+[detectors]
+enabled = ["stale", "backup", "version_sprawl", "bloat"]
+
+[stale]
+active_slugs = []
+
+[output]
+report_path = ".trashman/report.md"

@@ -1,0 +1,19 @@
+{
+  "name": "trashman",
+  "owner": {"name": "Ondium", "email": "mike@ondiumsolutions.com"},
+  "description": "Vault hygiene + lifecycle tools for Claude Code",
+  "plugins": [
+    {
+      "name": "trashman",
+      "source": "./plugins/trashman",
+      "description": "Vault hygiene scanner — finds stale files, backups, version sprawl, bloat. v0.1.0",
+      "version": "0.1.0",
+      "author": {"name": "Michael G. Banchick"},
+      "homepage": "https://github.com/Ondium/trashman",
+      "repository": "https://github.com/Ondium/trashman",
+      "license": "MIT",
+      "keywords": ["vault", "hygiene", "obsidian", "lifecycle", "cleanup", "claude-code"],
+      "category": "knowledge-management"
+    }
+  ]
+}
